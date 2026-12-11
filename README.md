@@ -133,4 +133,4 @@ Source: https://github.com/afzalbuilds/package-tracker-claude-plugin. Changes in
 
 Using another AI agent (Codex, Gemini CLI, Copilot, Grok, Cursor, Hermes Agent, OpenCode)? The same skills are packaged for those apps at https://github.com/afzalbuilds/trackbuddy-parcel-tracker.
 
-Last verified: 2026-12-11 for Actor prices, limits and fields, against the live Apify listings. Live lookups in Claude were last tested on 2026-11-17.
+Last verified: 2026-12-11 for Actor prices, limits and fields, against the live Apify listings. Live lookups in Claude were last tested on 2026-11-17; `claude plugin validate` passes on Claude Code 2.1.341.
