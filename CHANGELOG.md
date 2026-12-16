@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (2026-12-16)
+
+- The `find-shipping-location` skill now says that the location Actor is published by the plugin's author, who is paid per run, and that the carriers' own location finders are free.
+- Before the first location search in a conversation, even a five-location one, the skill shows the estimated cost and waits for the user's yes. A request such as "post office near me" no longer starts a paid search on its own.
+
 ## 1.3.0 (2026-12-11)
 
 - Added three trackers: Aramex, Aramex Australia and New Zealand (formerly Fastway), and Pakistani couriers (TCS, Leopards, M&P, Trax, Blue-Ex, PostEx, Call Courier, Pakistan Post, DEX and Speedaf).

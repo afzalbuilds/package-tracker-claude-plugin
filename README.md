@@ -78,7 +78,7 @@ The plugin itself is free. Each tracked record is billed by Apify on your accoun
 | Pakistan couriers (TCS, Leopards, M&P and others) | USD 0.003 | USD 0.005 | USD 0.035 |
 | Shipping locations (USPS, UPS, FedEx near a US ZIP code) | USD 0.065442 per location | USD 0.006251 | USD 0.66 |
 
-Before any batch over 10 numbers, Claude tells you the estimated cost and asks before running. Ask "what will it cost to track these" to get an estimate without running anything. A location search is priced per location returned, so Claude asks for five locations unless you want more.
+Before any batch over 10 numbers, Claude tells you the estimated cost and asks before running. Ask "what will it cost to track these" to get an estimate without running anything. A location search is priced per location returned, so Claude asks for five locations unless you want more. Before the first location search in a chat, Claude tells you it runs the plugin author's paid Actor on your Apify account, gives the estimate (about USD 0.33 for five locations) and waits for your yes; asking "where is the nearest post office" does not start a paid search on its own.
 
 ## Data and privacy
 
@@ -106,7 +106,7 @@ Before any batch over 10 numbers, Claude tells you the estimated cost and asks b
 
 **Can I track TCS, Leopards or Pakistan Post?** Yes, together with M&P, Trax, Blue-Ex, PostEx, Call Courier, DEX (Daraz Express) and Speedaf. Give the consignment (CN) number and name the courier or say it is a Pakistani parcel; the tracker then works out the courier from the number. TCS and PostEx remove parcels from public tracking some months after delivery, so older numbers come back as not found, at no charge.
 
-**Can it find a post office or drop-off point near me?** Yes, in the United States. Give a five-digit ZIP code and Claude lists the nearest USPS, UPS or FedEx locations with address, distance, hours and a link to the carrier's page. Each location returned costs about USD 0.065, so Claude returns five unless you ask for more. FedEx rows carry no opening hours, and holiday closures are not included.
+**Can it find a post office or drop-off point near me?** Yes, in the United States. Give a five-digit ZIP code and Claude lists the nearest USPS, UPS or FedEx locations with address, distance, hours and a link to the carrier's page. Each location returned costs about USD 0.065, so Claude returns five unless you ask for more, and it shows the cost and waits for your yes before the first search. The carriers' own location finders on their websites are free. FedEx rows carry no opening hours, and holiday closures are not included.
 
 **Can I track a shipping container?** Yes, for cargo carried by Maersk: give the container number (4 letters and 7 digits), the bill of lading number or the booking number. You get the latest event, the vessel, the next planned move and the estimated arrival date. Other ocean lines are not covered.
 
